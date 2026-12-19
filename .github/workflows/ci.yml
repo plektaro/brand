@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: MIT
+# The licence check (REUSE) and a sign-off (DCO) on every commit of a pull request – both from falkoss/starterpack,
+# pinned by commit.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  licences:
+    uses: falkoss/starterpack/.github/workflows/reuse.yml@19c8daaba3d9db2c5ac2bf8970783bae64f55412
+  sign-off:
+    uses: falkoss/starterpack/.github/workflows/dco.yml@19c8daaba3d9db2c5ac2bf8970783bae64f55412

@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: MIT
+# plektaro's palette – the one source of the brand's colours. generate.py draws the artwork with it; plektaro's design
+# tokens (plektaro/plektaro: brand/tokens.toml, [palette]) carry a copy: change a colour here, then there.
+[palette]
+night = "#0D1117"         # near-black – backgrounds
+paper = "#E6EDF3"         # text on dark
+ice = "#E8F4FF"           # the clamp on dark
+ink = "#14202B"           # text and the clamp on light
+blue_deep = "#2B63C6"     # fibres on dark (deep); the accent on light
+blue = "#4C9BFF"          # the one accent, on dark
+blue_ice = "#A6D4FF"      # fibres on dark (light)
+navy = "#1E3F7A"          # fibres on light (deep)
+blue_soft = "#6FA8E6"     # fibres on light (light)
+reed = "#8B949E"          # muted text
+grid = "#1C232B"          # faint lines on dark
